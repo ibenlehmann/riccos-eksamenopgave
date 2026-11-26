@@ -1,0 +1,26 @@
+/*Navbar*/
+/* Navbar styling */
+.navbarfixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--color-bright);
+}
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  background-color: var(--color-bright);
+  width: 100%;
+  padding: 96px var(--space-xl);
+  z-index: 1000;
+}
+.mobile-menu a {
+  padding: var(--space-sm) 0;
+}
+.logo,
+.navicon {
+  z-index: 1001;
+}
