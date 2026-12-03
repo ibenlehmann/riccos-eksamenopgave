@@ -24,3 +24,116 @@
 .navicon {
   z-index: 1001;
 }
+
+/******* Menu ********/
+.header-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: relative;
+}
+
+.logo img {
+  width: 180px;
+  height: auto;
+  display: block;
+}
+
+/* Burger menu */
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 10;
+  background-color: #efe7d7;
+}
+
+.burger .line {
+  width: 27px;
+  height: 2px;
+  background-color: #2f180f;
+  transition: 0.3s;
+}
+
+/* Navigation på mobil */
+
+.menulinks {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  padding: 20px;
+}
+
+.menulinks.active {
+  display: block;
+  background-color: #efe7d7;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-link {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+.menulinks {
+  display: none;
+}
+
+.menulinks.active {
+  display: block;
+}
+
+.menu-link:hover {
+  color: #d55b38;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+
+@media screen and (min-width: 768px) {
+  .header-menu {
+    padding: 20px 50px;
+  }
+
+  .burger {
+    display: none;
+  }
+
+  .menulinks {
+    display: block;
+    position: static;
+    width: auto;
+    padding: 0;
+  }
+
+  .menu {
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+    background-color: #efe7d7;
+  }
+
+  .menu-link {
+    font-size: 1.2rem;
+    font-family: quicksand;
+    color: #2f180f;
+  }
+}
