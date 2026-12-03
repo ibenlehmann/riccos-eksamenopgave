@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 
 <head>
     <meta charset="UTF-8">
@@ -10,26 +10,154 @@
         href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Coming+Soon&family=Quicksand:wght@300..700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="knap.css">
     <link rel="stylesheet" href="system.css">
+
+    <link rel="stylesheet" href="knap.css">
+    <link rel="stylesheet" href="laura.css">
     <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="iben.css">
 
     <script src="login.js"></script>
-    <title>Document</title>
+    <title>Forside</title>
 </head>
 
 <body>
+
+    <header>
+
+        <nav class="header-menu">
+            <div id="logotype-wrapper" class="logo">
+                <a href="index.html"><img src="billeder/Frame 37.png" alt=""></a>
+            </div>
+            <div class="menulinks">
+                <ul class="menu">
+                    <li>
+                        <a class="menu-link" href="index.html">Menu</a>
+                    </li>
+                    <li>
+                        <a class="menu-link" href="index.html">Lokationer</a>
+                    </li>
+                    <li>
+                        <a class="menu-link" href="ea.html">Om kaffen</a>
+                    </li>
+                    <li>
+                        <a class="menu-link" href="index.html">Klima</a>
+                    </li>
+                    <li>
+                        <a class="menu-link" href="index.html">Kontakt</a>
+                    </li>
+                </ul>
+            </div>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+
+        </nav>
+
+    </header>
+
     <main>
-        <p class="display1">Din lokale</p>
-        <p class="display2">Kaffebar</p>
-        <h1>Riccos</h1>
-        <h2>Hej</h2>
-        <h3>hej </h3>
-        <h4>heeej</h4>
-        <p>heeeeeeeej</p>
-        <p class="p-large p-bold">heeeeeiiiiijjj</p>
+        <section class="hero">
+
+            <!-- Tekstindhold -->
+            <div class="hero__content">
+
+                <div class="hero__heading">
+                    <p class="display1">DIN LOKALE</p>
+                    <p class="display2">Kaffebar</p>
+                </div>
+
+                <div class="hero__text">
+                    <p>
+                        Vi rister selv vores kaffebønner hver uge,
+                        så du altid får frisk kaffe med god smag
+                        og omtanke for klimaet.
+                    </p>
+
+                    <p>
+                        Kig forbi i din nærmeste kaffebar!
+                    </p>
+                </div>
+
+
+                <a href="#" class="hero__button">
+                    BESØG OS
+                </a>
+
+            </div>
+
+
+            <!-- Billedcollage -->
+            <div class="hero__gallery">
+
+                <div class="hero__panel">
+                    <img src="img_laura/hero1.webp" alt="Hyggelig kaffebar med gæster" class="hero__image">
+                </div>
+
+                <div class="hero__panel">
+                    <img src="img_laura/hero2stor.webp" alt="Barista hælder mælk i kaffe" class="hero__image">
+                </div>
+
+                <div class="hero__panel">
+                    <img src="img_laura/hero3stor.webp" alt="Hyggeligt caféinteriør" class="hero__image">
+                </div>
+
+            </div>
+
+        </section>
 
     </main>
+
+
+    <footer class="bg-brown700 text-secondary">
+        <section class="grid">
+
+            <div class="col-6 col-sm-4 col-md-3 col-start-2 row-span-2">
+                <img src="iben_img/logo_footer.png" alt="Ricco's logo" width="150">
+                <p class="cta m-t-xs">Din lokale kaffebar, hver dag. Kaffe af god kvalitet.</p>
+                <p class="cta m-b-xs">Åbent alle dage kl. 7:30-18</p>
+                <div class="flex gap-xs">
+                    <img src="iben_img/social-fb.png" alt="Facebook logo" width="24">
+                    <img src="iben_img/social-insta.png" alt="Instagram logo" width="24">
+                    <img src="iben_img/kontrolsmiley.png" alt="Kontrolsmiley" width="24">
+                </div>
+            </div>
+
+            <div class="lokationer col-2 col-start-8 col-sm-2 col-sm-start-6 col-md-2 col-md-start-5 row-span-3">
+                <p class="cta m-b-xs">Lokationer</p>
+                <p class="cta-small">Vesterbro</p>
+                <p class="cta-small">Nørrebro</p>
+                <p class="cta-small">Sydhavnen</p>
+                <p class="cta-small">Valby</p>
+                <p class="cta-small">Christianshavn</p>
+                <p class="cta-small">Brønshøj</p>
+                <p class="cta-small">Lyngby</p>
+                <p class="cta-small">Hørsholm</p>
+            </div>
+
+            <div
+                class="col-6 col-start-2 row-start-3 sm:row-start-auto col-sm-4 col-sm-start-9 col-md-2 col-md-start-7">
+                <p class="cta m-b-xs">Kontakt</p>
+                <p class="cta-small">info@riccos.dk</p>
+                <p class="cta-small">Job</p>
+                <p class="cta-small">Smiley-rapport</p>
+            </div>
+
+            <div class="col-9 col-start-2 col-sm-4 col-sm-start-9 col-md-3">
+                <p class="cta m-b-xs">Tilmeld dig vores nyhedsbrev:</p>
+                <p class="cta-small m-b-xs">Omkring en mail om måneden</p>
+                <input class="footer-input m-b-xs" type="email" placeholder="Din e-mail">
+                <button class="footer-btn bg-secondary cta-small">TILMELD</button>
+            </div>
+
+        </section>
+    </footer>
+
+
+    <script src="burger_menu.js"></script>
+
 </body>
 
 </html>

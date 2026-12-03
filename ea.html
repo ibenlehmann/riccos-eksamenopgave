@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 
 <head>
     <meta charset="UTF-8">
@@ -14,7 +14,10 @@
     <link rel="stylesheet" href="system.css">
     <link rel="stylesheet" href="navbar.css">
     <link rel="stylesheet" href="ea.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="iben.css">
+
+    <script src="login.js"></script>
+    <title>Om Kaffen</title>
 </head>
 
 <body>
@@ -28,19 +31,19 @@
             <div class="menulinks">
                 <ul class="menu">
                     <li>
-                        <a class="menu-link" href="produktliste.html">Menu</a>
+                        <a class="menu-link" href="index.html">Menu</a>
                     </li>
                     <li>
-                        <a class="menu-link" href="omos.html">Lokationer</a>
+                        <a class="menu-link" href="index.html">Lokationer</a>
                     </li>
                     <li>
-                        <a class="menu-link" href="kontakt.html">Om kaffen</a>
+                        <a class="menu-link" href="ea.html">Om kaffen</a>
                     </li>
                     <li>
-                        <a class="menu-link" href="kontakt.html">Klima</a>
+                        <a class="menu-link" href="index.html">Klima</a>
                     </li>
                     <li>
-                        <a class="menu-link" href="kontakt.html">Kontakt</a>
+                        <a class="menu-link" href="index.html">Kontakt</a>
                     </li>
                 </ul>
             </div>
@@ -55,43 +58,162 @@
     </header>
 
     <main>
+        <section class="bruntext">
 
-        <h1>Vores Kaffe</h1>
+            <h1>Vores Kaffe</h1>
 
-        <div class="voreskaffe">
-            <div class="voreskaffe1">
-                <img src="billeder/Skærmbillede 2026-11-29 kl. 21.57.47.png" alt="Kaffen">
-                <p class="kaffedesc">Inspireret af Riccos trang til Jazz, grafisk layout af Nicolai Bejder og
-                    illustrationer tegnet
-                    af Kasper Eistrup.</p>
+            <div class="voreskaffe">
+                <div class="voreskaffe1">
+                    <img class="eabillede" src="billeder/Skærmbillede 2026-11-29 kl. 21.57.47.png" alt="Kaffen">
+                    <p class="kaffedesc">Inspireret af Riccos trang til Jazz, grafisk layout af Nicolai Bejder og
+                        illustrationer tegnet
+                        af Kasper Eistrup.</p>
+                </div>
+
+                <div class="voreskaffe2">
+                    <p>Der er sket meget siden Ricco ristede sine første bønner på en stegepande over åben ild. Men én
+                        ting
+                        har ikke ændret
+                        sig: Hver uge rister vi stadig selv de bønner, du finder i vores kaffebarer.</p>
+                    <p class="text1">Vi går op i hver eneste detalje, fra ristning til den færdige kop. For når der står
+                        Riccos på posen,
+                        er det vores
+                        signatur på godt håndværk. Gå på opdagelse i vores udvalg af kaffe, og find din favorit.</p>
+                </div>
+
+
             </div>
 
-            <div class="voreskaffe2">
-                <p>Der er sket meget siden Ricco ristede sine første bønner på en stegepande over åben ild. Men én ting
-                    har ikke ændret
-                    sig: Hver uge rister vi stadig selv de bønner, du finder i vores kaffebarer.</p>
-                <p class="text1">Vi går op i hver eneste detalje, fra ristning til den færdige kop. For når der står
-                    Riccos på posen,
-                    er det vores
-                    signatur på godt håndværk. Gå på opdagelse i vores udvalg af kaffe, og find din favorit.</p>
+            <div class="selection">
+                <h2>Udforsk vores kaffe</h2>
+
+                <div class="selection1">
+
+                    <a href="#white-magic">
+                        <h4>White Magic</h4>
+                    </a>
+                    <a href="#bitches-brew">
+                        <h4>Bitches Brew</h4>
+                    </a>
+                    <a href="#orangu-tang">
+                        <h4>Orangu Tang</h4>
+                    </a>
+                    <a href="#black-death">
+                        <h4>Black Death</h4>
+                    </a>
+
+                </div>
             </div>
 
-
-        </div>
-
-        <div class="selection">
-            <h2>Udforsk vores kaffe</h2>
-
-            <div class="selection1">
-                <h4>White Magic</h4>
-                <h4>Bitches Brew</h4>
-                <h4>Orangu Tang</h4>
-                <h4>Black Death</h4>
-            </div>
-        </div>
-
+        </section>
 
     </main>
+
+    <!-- 1: Grøn del  -->
+    <section id="bitches-brew" class="bg-green grid gap-zero m-zero fra-venstre">
+        <div class="col-12 col-md-6 text-secondary p-xxxl flex flex-col justify-center kaffe-text">
+            <h2 class="text-orange700">bitches brew</h2>
+            <p>Kaffen kommer fra Yirgacheffe i Etiopien, hvor den høstes fra oktober til december i 2.200 meters
+                højde. Den
+                er vådforarbejdet og har en karakteristisk smagsprofil med floralsk sødme, kompleks aroma og en let
+                syrlighed.</p>
+        </div>
+        <div class="col-12 col-md-6 kaffe-img">
+            <img class="col-12 col-md-6" src="iben_img/img-greeen.png" alt="kaffe plantage">
+            <img class="kaffe-pose" src="iben_img/bitchesbrew.png" alt="Bitches Brew kaffepose">
+        </div>
+    </section>
+
+    <!-- 2: Hvid del  -->
+    <section id="white-magic" class="bg-coldbrown50 grid gap-zero m-zero grid-dense fra-hojre">
+        <div
+            class="col-12 col-md-6 col-md-start-7 bg-coldbrown50 text-primary p-xxxl flex flex-col justify-center kaffe-text">
+            <h2 class="text-green">white magic</h2>
+            <p>Kaffen kommer fra Tarrazú i Costa Rica, hvor den høstes fra januar til marts i 1.300 meters højde.
+                Den er vådforarbejdet
+                og har en fyldig og kraftig sødme, hvor intensiteten er vidunderligt balanceret.</p>
+        </div>
+        <div class="col-12 col-md-6 col-md-start-1 kaffe-img kaffe-img-venstre">
+            <img class="col-12 col-md-6" src="iben_img/img-white.png" alt="kaffebønner samlet i hvide poser">
+            <img class="kaffe-pose" src="iben_img/whitemagic.png" alt="White Magic kaffepose">
+        </div>
+    </section>
+
+    <!-- 3: Orange del  -->
+    <section id="orangu-tang" class="bg-orange700 grid gap-zero m-zero fra-venstre">
+        <div class="col-12 col-md-6 text-secondary p-xxxl flex flex-col justify-center kaffe-text">
+            <h2 class="text-brown800">orangu tang</h2>
+            <p>Kaffen kommer fra Antigua i Guatemala, hvor den høstes fra september til april i 1.700 meters højde.
+                Den er
+                vådforarbejdet og har en intens smagsprofil med søde krydderier, kakaobitterhed, en tung aroma og en
+                let syrlighed med
+                noter af drue.</p>
+        </div>
+        <div class="col-12 col-md-6 kaffe-img">
+            <img class="col-12 col-md-6" src="iben_img/img-orange.png" alt="kaffe som bliver tørret i solen">
+            <img class="kaffe-pose fra-venstre" src="iben_img/orangutang.png" alt="Orangu Tang kaffepose">
+        </div>
+    </section>
+
+    <!-- 2: Brun del  -->
+    <section id="black-death" class="bg-brown800 grid gap-zero m-zero grid-dense fra-hojre">
+        <div class="col-12 col-md-6 col-md-start-7 text-secondary p-xxxl flex flex-col justify-center kaffe-text ">
+            <h2 class="text-orange700">black death</h2>
+            <p>Kaffen er et Dolce blend bestående af 60 % Guatemala, 20 % Etiopien og 20 % Costa Rica. Blandingen
+                har en tung og
+                balanceret sødme med en livlig bitterhed og en intens smagsprofil.</p>
+        </div>
+        <div class="col-12 col-md-6 col-md-start-1 kaffe-img kaffe-img-venstre">
+            <img class="col-12 col-md-6" src="iben_img/img-black.png" alt="kaffe bønner som bliver ristet">
+            <img class="kaffe-pose" src="iben_img/blackdeath.png" alt="Black Death kaffepose">
+        </div>
+    </section>
+
+    <footer class="bg-brown700 text-secondary">
+        <section class="grid">
+
+            <div class="col-6 col-sm-4 col-md-3 col-start-2 row-span-2">
+                <img src="iben_img/logo_footer.png" alt="Ricco's logo" width="150">
+                <p class="cta m-t-xs">Din lokale kaffebar, hver dag. Kaffe af god kvalitet.</p>
+                <p class="cta m-b-xs">Åbent alle dage kl. 7:30-18</p>
+                <div class="flex gap-xs">
+                    <img src="iben_img/social-fb.png" alt="Facebook logo" width="24">
+                    <img src="iben_img/social-insta.png" alt="Instagram logo" width="24">
+                    <img src="iben_img/kontrolsmiley.png" alt="Kontrolsmiley" width="24">
+                </div>
+            </div>
+
+            <div class="lokationer col-2 col-start-8 col-sm-2 col-sm-start-6 col-md-2 col-md-start-5 row-span-3">
+                <p class="cta m-b-xs">Lokationer</p>
+                <p class="cta-small">Vesterbro</p>
+                <p class="cta-small">Nørrebro</p>
+                <p class="cta-small">Sydhavnen</p>
+                <p class="cta-small">Valby</p>
+                <p class="cta-small">Christianshavn</p>
+                <p class="cta-small">Brønshøj</p>
+                <p class="cta-small">Lyngby</p>
+                <p class="cta-small">Hørsholm</p>
+            </div>
+
+            <div
+                class="col-6 col-start-2 row-start-3 sm:row-start-auto col-sm-4 col-sm-start-9 col-md-2 col-md-start-7">
+                <p class="cta m-b-xs">Kontakt</p>
+                <p class="cta-small">info@riccos.dk</p>
+                <p class="cta-small">Job</p>
+                <p class="cta-small">Smiley-rapport</p>
+            </div>
+
+            <div class="col-9 col-start-2 col-sm-4 col-sm-start-9 col-md-3">
+                <p class="cta m-b-xs">Tilmeld dig vores nyhedsbrev:</p>
+                <p class="cta-small m-b-xs">Omkring en mail om måneden</p>
+                <input class="footer-input m-b-xs" type="email" placeholder="Din e-mail">
+                <button class="footer-btn bg-secondary cta-small">TILMELD</button>
+            </div>
+
+        </section>
+    </footer>
+
+
     <script src="burger_menu.js"></script>
 </body>
 
