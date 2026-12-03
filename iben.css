@@ -123,9 +123,27 @@
 }
 
 .footer-btn {
+  display: inline-block;
+  color: var(--color-brown700);
+
+  font-family: var(--font-family-body);
+  font-weight: 700;
+  text-decoration: none;
+
+  padding: 12px 30px;
   border-radius: var(--radius-xl);
-  padding: var(--space-xs) var(--space-sm);
-  color: var(--color-brown800);
+  box-shadow: var(--shadow-sm);
+}
+
+.footer-btn {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.footer-btn:hover {
+  background-color: var(--color-primary-white);
+  color: var(--color-brown700);
 }
 
 .row-span-2 {
