@@ -1,0 +1,165 @@
+/* Manglende farve-klasser (bruger dine tokens) */
+.bg-green {
+  background-color: var(--color-green);
+}
+.bg-coldbrown50 {
+  background-color: var(--color-coldbrown50);
+}
+.bg-orange700 {
+  background-color: var(--color-orange700);
+}
+.bg-brown800 {
+  background-color: var(--color-brown800);
+}
+
+.text-green {
+  color: var(--color-green);
+}
+.text-orange700 {
+  color: var(--color-orange700);
+}
+.text-brown800 {
+  color: var(--color-brown800);
+}
+
+.kaffe-img {
+  position: relative;
+}
+
+.kaffe-img img:first-child {
+  width: 100%;
+  display: block;
+}
+
+.kaffe-pose {
+  position: absolute;
+  width: 80px;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.kaffe-text {
+  padding-bottom: var(--space-5xl);
+}
+
+/* Lader billedet stå i kolonne 1, selvom teksten kommer først i HTML */
+.grid-dense {
+  grid-auto-flow: dense;
+}
+
+/* Desktop */
+@media (min-width: 960px) {
+  .kaffe-pose {
+    top: 50%;
+    left: 0;
+    width: 100px;
+  }
+  .kaffe-text {
+    padding-bottom: var(--space-xxxl);
+  }
+
+  /* Desktop: posen ligger på højre kant af billedet i stedet for venstre */
+  .kaffe-img-venstre .kaffe-pose {
+    left: auto;
+    right: 0;
+    transform: translate(50%, -50%);
+  }
+}
+
+/********** Animation ***********/
+/* Animation fra venstre */
+.fra-venstre .kaffe-text,
+.fra-venstre .kaffe-pose {
+  animation: slideFromLeft linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 80%;
+}
+
+/* Animation fra højre */
+.fra-hojre .kaffe-text,
+.fra-hojre .kaffe-pose {
+  animation: slideFromRight linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 80%;
+}
+
+@keyframes slideFromLeft {
+  from {
+    opacity: 0;
+    translate: -150px 0;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes slideFromRight {
+  from {
+    opacity: 0;
+    translate: 150px 0;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/************ footer ************/
+
+.bg-brown700 {
+  background-color: var(--color-brown700);
+  padding: 100px 0px;
+}
+
+.footer-input {
+  background-color: var(--color-primary-white);
+  border: none;
+  border-radius: var(--radius-xl);
+  padding: var(--space-xs);
+}
+
+.footer-btn {
+  border-radius: var(--radius-xl);
+  padding: var(--space-xs) var(--space-sm);
+  color: var(--color-brown800);
+}
+
+.row-span-2 {
+  grid-row: span 2;
+}
+
+.row-span-3 {
+  grid-row: span 3;
+}
+
+@media (min-width: 960px) {
+  .row-span-2,
+  .row-span-3 {
+    grid-row: span 1;
+  }
+}
+
+.lokationer {
+  padding-top: 60px;
+}
+
+.row-start-2 {
+  grid-row-start: 2;
+}
+.row-start-3 {
+  grid-row-start: 3;
+}
+
+/* Nulstil fra tablet og op, så Lokationer starter øverst igen */
+@media (min-width: 760px) {
+  .sm\:row-start-auto {
+    grid-row-start: auto;
+  }
+  .lokationer {
+    padding-top: 0px;
+  }
+}
